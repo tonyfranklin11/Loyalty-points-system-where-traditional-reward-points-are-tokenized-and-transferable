@@ -173,7 +173,6 @@
       (ok true))))
 
 ;; Core Loyalty Functions
-
 ;; Issue points to a user (callable by authorized merchants)
 (define-public (issue-points (recipient principal) (amount uint))
   (let (
