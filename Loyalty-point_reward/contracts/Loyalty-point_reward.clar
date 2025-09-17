@@ -386,7 +386,6 @@
     (asserts! (is-eq tx-sender CONTRACT_OWNER) ERR_UNAUTHORIZED)
     (var-set contract-paused true)
     (ok true)))
-
 ;; Update points expiry duration (only owner)
 (define-public (update-expiry-duration (new-duration uint))
   (begin
