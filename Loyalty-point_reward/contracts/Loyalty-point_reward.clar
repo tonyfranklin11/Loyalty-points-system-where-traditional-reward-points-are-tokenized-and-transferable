@@ -141,7 +141,6 @@
     (ok (var-get contract-paused))))
 
 ;; Merchant Management
-
 ;; Register a new merchant
 (define-public (register-merchant 
   (merchant principal) 
