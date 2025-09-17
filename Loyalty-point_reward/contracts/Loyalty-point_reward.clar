@@ -302,7 +302,6 @@
       (ok true))))
 
 ;; Helper Functions
-
 ;; Redeem points from user's batches (FIFO - oldest first)
 (define-private (redeem-from-batches (user principal) (amount uint))
   (let ((current-time (get-time)))
