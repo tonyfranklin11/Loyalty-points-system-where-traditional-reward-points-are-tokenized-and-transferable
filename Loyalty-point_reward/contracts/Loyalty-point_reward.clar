@@ -227,7 +227,6 @@
         { amount: final-amount, action: "issued", merchant: (some tx-sender) })
       
       (ok final-amount))))
-
 ;; Transfer points between users
 (define-public (transfer-points (recipient principal) (amount uint))
   (let ((current-time (get-time)))
