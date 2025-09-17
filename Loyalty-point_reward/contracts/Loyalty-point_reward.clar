@@ -311,7 +311,6 @@
       (if (is-eq (get remaining result) u0)
           (ok true)
           ERR_INSUFFICIENT_BALANCE))))
-
 ;; Helper for batch redemption
 (define-private (redeem-from-batch 
   (batch-id uint) 
