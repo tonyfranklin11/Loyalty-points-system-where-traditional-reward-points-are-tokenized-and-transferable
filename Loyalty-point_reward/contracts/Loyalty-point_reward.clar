@@ -161,7 +161,6 @@
       })
       (map-set authorized-merchants merchant true)
       (ok true))))
-
 ;; Update merchant status
 (define-public (update-merchant-status (merchant principal) (active bool))
   (begin
