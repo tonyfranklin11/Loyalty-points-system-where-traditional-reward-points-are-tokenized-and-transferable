@@ -340,7 +340,6 @@
     (map-get? user-profiles user))))
     (map-set user-profiles user 
       (merge profile { last-activity: timestamp }))))
-
 ;; Determine user tier based on total earned points
 (define-private (update-user-tier (total-earned uint))
   (if (>= total-earned u10000)
