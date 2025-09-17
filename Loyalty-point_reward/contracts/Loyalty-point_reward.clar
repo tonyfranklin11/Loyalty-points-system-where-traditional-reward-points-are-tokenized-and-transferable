@@ -132,7 +132,6 @@
     (asserts! (is-eq tx-sender CONTRACT_OWNER) ERR_UNAUTHORIZED)
     (map-set admin-permissions admin granted)
     (ok true)))
-
 ;; Pause/unpause contract
 (define-public (toggle-pause)
   (begin
