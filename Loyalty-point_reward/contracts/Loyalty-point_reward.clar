@@ -269,7 +269,6 @@
         { amount: amount, action: "received", merchant: none })
       
       (ok true))))
-
 ;; Redeem points (burn them)
 (define-public (redeem-points (amount uint) (description (string-ascii 50)))
   (let ((current-time (get-time)))
